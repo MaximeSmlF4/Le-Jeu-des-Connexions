@@ -1,0 +1,45 @@
+{
+  "name": "Grille n°15",
+  "categories": [
+    {
+      "name": "Parties du Corps Humain, en Phonétique...",
+      "level": "1",
+      "words": [
+        "Fasse",
+        "Couds",
+        "Né",
+        "Do"
+      ]
+    },
+    {
+      "name": "... de Bord",
+      "level": "2",
+      "words": [
+        "Tableau",
+        "Journal",
+        "Écran",
+        "Changer"
+      ]
+    },
+    {
+      "name": "Noms d'Animaux précédés d'un 'C'",
+      "level": "3",
+      "words": [
+        "Craie",
+        "Cours",
+        "Cane",
+        "Clama"
+      ]
+    },
+    {
+      "name": "...vision",
+      "level": "4",
+      "words": [
+        "Télé",
+        "Ré",
+        "Euro",
+        "Super"
+      ]
+    }
+  ]
+}
