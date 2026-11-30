@@ -1,1 +1,45 @@
-
+{
+  "name": "Grille n°16 [Juliette's Ph.D. Defense]",
+  "categories": [
+    {
+      "name": "L-...",
+      "level": "1",
+      "words": [
+        "Function",
+        "Group",
+        "Parameter",
+        "Packet"
+      ]
+    },
+    {
+      "name": "Words that start with a 'climbing-related' word",
+      "level": "2",
+      "words": [
+        "Flag Variety",
+        "Beta Function",
+        "Knot Theory",
+        "Chalkboard"
+      ]
+    },
+    {
+      "name": "Famous Acronyms",
+      "level": "3",
+      "words": [
+        "Callelongue Riou If Morgiou",
+        "Invariant Harmonic Plancherel",
+        "Ratatouille Bouillabaisse Pastis",
+        "Coutens Nervo Ramos Sommella"
+      ]
+    },
+    {
+      "name": "Words that contain 'dr'... Congrats Juliette!!! 🥳 ",
+      "level": "4",
+      "words": [
+        "Quadratic",
+        "Alessandro",
+        "Rodrigues",
+        "Harish-Chandra"
+      ]
+    }
+  ]
+}
